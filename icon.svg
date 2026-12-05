@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Software copyright guide: a document with a seal">
+  <rect width="64" height="64" rx="14" fill="#f5f1ea"/>
+  <rect x="12" y="10" width="32" height="44" rx="4" fill="#ffffff" stroke="#3f3a34" stroke-width="2"/>
+  <g fill="#b9b0a3">
+    <rect x="18" y="18" width="20" height="3" rx="1.5"/>
+    <rect x="18" y="26" width="16" height="3" rx="1.5"/>
+    <rect x="18" y="34" width="20" height="3" rx="1.5"/>
+  </g>
+  <g transform="translate(44 44)">
+    <circle r="13" fill="none" stroke="#c9553d" stroke-width="3"/>
+    <path d="M-5 -1 h10 M-5 4 h10 M-1 -6 v11 M3 -6 v11" stroke="#c9553d" stroke-width="2" fill="none"/>
+  </g>
+</svg>

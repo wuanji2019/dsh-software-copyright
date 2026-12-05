@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="A document, a checklist, and a seal representing a software copyright registration package">
+  <rect width="640" height="300" fill="#f5f1ea"/>
+  <rect x="48" y="38" width="250" height="224" rx="10" fill="#ffffff" stroke="#c9c1b4" stroke-width="2"/>
+  <rect x="72" y="66" width="120" height="10" rx="5" fill="#3f3a34"/>
+  <rect x="72" y="92" width="196" height="6" rx="3" fill="#b9b0a3"/>
+  <rect x="72" y="110" width="180" height="6" rx="3" fill="#b9b0a3"/>
+  <rect x="72" y="128" width="200" height="6" rx="3" fill="#b9b0a3"/>
+  <rect x="72" y="146" width="150" height="6" rx="3" fill="#b9b0a3"/>
+  <rect x="72" y="180" width="196" height="52" rx="6" fill="#efe9df"/>
+  <rect x="86" y="196" width="30" height="20" rx="3" fill="#c9553d"/>
+  <rect x="128" y="196" width="120" height="6" rx="3" fill="#b9b0a3"/>
+  <rect x="128" y="212" width="96" height="6" rx="3" fill="#b9b0a3"/>
+
+  <rect x="330" y="48" width="212" height="204" rx="10" fill="#ffffff" stroke="#c9c1b4" stroke-width="2"/>
+  <rect x="352" y="74" width="120" height="10" rx="5" fill="#3f3a34"/>
+  <g fill="none" stroke="#4f7d5a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M352 112 l8 8 l14 -16"/>
+    <path d="M352 148 l8 8 l14 -16"/>
+    <path d="M352 184 l8 8 l14 -16"/>
+  </g>
+  <g fill="#b9b0a3">
+    <rect x="388" y="108" width="126" height="6" rx="3"/>
+    <rect x="388" y="144" width="104" height="6" rx="3"/>
+    <rect x="388" y="180" width="118" height="6" rx="3"/>
+  </g>
+
+  <g transform="translate(452 214) rotate(-8)">
+    <circle r="38" fill="none" stroke="#c9553d" stroke-width="4"/>
+    <circle r="29" fill="none" stroke="#c9553d" stroke-width="2"/>
+    <path d="M-12 -4 h24 M-12 8 h24 M-4 -16 v34 M8 -16 v34" stroke="#c9553d" stroke-width="3" fill="none"/>
+  </g>
+</svg>

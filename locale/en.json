@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Software copyright guide",
+    "description": "Adds a loadable skill that walks through a China software copyright (R11) registration: ownership checks, form fields, the 60-page source and document excerpts, signature and truthfulness declarations, and the reasons applications get returned. After installing, ask the agent “帮我申请软著” or “检查我的软著材料” in any session; the guide loads on demand. The skill reads the local guide only, sends nothing elsewhere, and changes nothing when the bundle is turned off. It is guidance, not legal advice: confirm the current rules and fees with the China Copyright Protection Center.",
+    "detail": "docs/DETAIL.md"
+  }
+}
