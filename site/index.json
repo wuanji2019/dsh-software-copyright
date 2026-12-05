@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Software copyright tools",
+    "zh": "软著登记工具"
+  },
+  "description": {
+    "en": "Plugins for preparing a China software copyright (R11) registration package.",
+    "zh": "准备中国计算机软件著作权（R11）登记材料的插件。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-software-copyright",
+      "title": {
+        "en": "Software copyright guide",
+        "zh": "软件著作权登记指南"
+      },
+      "description": {
+        "en": "Adds a loadable skill that walks through a China software copyright (R11) registration: ownership checks, form fields, the 60-page source and document excerpts, signature and truthfulness declarations, and the reasons applications get returned. After installing, ask the agent “帮我申请软著” or “检查我的软著材料” in any session; the guide loads on demand. The skill reads the local guide only, sends nothing elsewhere, and changes nothing when the bundle is turned off. It is guidance, not legal advice: confirm the current rules and fees with the China Copyright Protection Center.",
+        "zh": "新增一个可加载技能，覆盖中国计算机软件著作权（R11）登记全流程：权属判断、申请表逐项、源程序前 30 页与后 30 页、文档鉴别材料、签章与真实性承诺，以及最常见的退回原因。安装后，在任意会话里说「帮我申请软著」或「检查我的软著材料」，指南会按需加载；也可以直接点名技能。技能只读取插件自带的本地文档，不联网、不上传内容；关闭插件后不再提供。指南是流程参考，不构成法律意见，具体规则与费用以中国版权保护中心当期要求为准。"
+      },
+      "icon": "icons/dsh-software-copyright.svg",
+      "homepage": "https://github.com/wuanji2019/dsh-software-copyright",
+      "repository": {
+        "url": "https://github.com/wuanji2019/dsh-software-copyright"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796458542,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/wuanji2019/dsh-software-copyright",
+            "commit": "2d2caa93d10cf92fb12e6de8a697390be3d8224c"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}

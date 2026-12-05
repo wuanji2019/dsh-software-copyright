@@ -36,25 +36,5 @@ site/                 可直接托管的插件索引
 scripts/make-index.mjs 生成索引
 ```
 
-## 发布到插件市场
 
-DSH 没有中心化市场：市场是「插件索引」——一个 JSON 文件，放在任意静态主机上，用户在 **插件 → 发现 → 添加索引源** 里填它的 URL。步骤如下：
 
-1. 把本目录推到一个公开 Git 仓库（GitHub / GitLab）。
-2. 生成索引（读取当前 commit 与仓库地址）：
-
-   ```sh
-   node scripts/make-index.mjs --repo https://github.com/<you>/dsh-software-copyright
-   ```
-
-   产物在 `site/index.json` 与 `site/icons/`。
-3. 把 `site/` 发布到 GitHub Pages、对象存储或任意 https 静态主机。
-4. 在 DSH：**插件 → 实验性插件 → 自定义插件索引** 打开，**发现 → 添加索引源**，填入 `index.json` 的 URL。
-
-索引字段与校验规则见 DSH 文档 `docs/user/guide/plugin-market.zh.md`。提交前建议用官方索引校验器检查一遍。
-
-## 注意
-
-- 指南是流程参考，不构成法律意见；具体规则、费用、时限以中国版权保护中心当期要求为准。
-- 技能只读取包内 `skills/guide.md`，不联网、不上传内容。
-- 插件关闭后技能不再注册，不残留状态。
